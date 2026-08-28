@@ -155,14 +155,14 @@ jobs:
 
       - name: Download DEV artifacts
         continue-on-error: true
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: test-dev-artifacts
           path: artifacts/dev
 
       - name: Download PROD artifacts
         continue-on-error: true
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: test-prod-artifacts
           path: artifacts/prod
